@@ -12,8 +12,8 @@ importers:
         specifier: ^4.1.1
         version: 4.1.1
       animejs:
-        specifier: ^4.0.0
-        version: 4.5.0
+        specifier: ^5.0.0
+        version: 5.1.0
       animore:
         specifier: ^2.0.3
         version: 2.0.3
@@ -352,8 +352,8 @@ packages:
   '@types/estree@1.0.9':
     resolution: {integrity: sha512-GhdPgy1el4/ImP05X05Uw4cw2/M93BCUmnEvWZNStlCzEKME4Fkk+YpoA5OiHNQmoS7Cafb8Xa3Pya8m1Qrzeg==}
 
-  animejs@4.5.0:
-    resolution: {integrity: sha512-NQimYX+lz8WaXonGS9zVVoviCIAjONeJayxacUditaivYLqyXgGjFKjuyl0aUUhFKm5MriX9ty1TGovNzoJQWA==}
+  animejs@5.1.0:
+    resolution: {integrity: sha512-T/4rpAwK5rkdZ5qtmMThPm5nW1pkFvPRWN2iU3Inqp4LfJSwGdLCx+keG13hAxbiar9I6EdcIBe7lP5DdzrOsg==}
     peerDependencies:
       '@types/three': '>=0.150.0'
       three: '>=0.150.0'
@@ -651,7 +651,7 @@ snapshots:
     dependencies:
       '@babel/parser': 7.29.7
       '@riotjs/parser': 10.0.0
-      '@riotjs/util': 10.1.2
+      '@riotjs/util': 10.2.0
       css-simple-parser: 3.0.2
       cssesc: 3.0.0
       cumpa: 2.0.1
@@ -828,7 +828,7 @@ snapshots:
 
   '@types/estree@1.0.9': {}
 
-  animejs@4.5.0: {}
+  animejs@5.1.0: {}
 
   animore@2.0.3:
     dependencies:
