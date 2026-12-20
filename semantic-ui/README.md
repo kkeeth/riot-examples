@@ -11,4 +11,4 @@ $ pnpm start
 
 Perhaps the browser will open automatically and the application should start.
 
-URL: [http://localhost:1234](http://localhost:1234)
+URL: [http://localhost:5173/](http://localhost:5173/)

@@ -2,7 +2,7 @@ import axios from 'axios'
 
 const searchGifs = (query) => {
   // API key
-  const key = process.env.API_KEY
+  const key = import.meta.env.VITE_API_KEY
   // base URL
   const baseUrl = "https://api.giphy.com/v1/gifs/search"
   // limit

@@ -3,9 +3,12 @@
   "version": "1.0.0",
   "description": "",
   "main": "src/main.js",
+  "type": "module",
   "scripts": {
-    "start": "parcel index.html --open",
-    "build": "parcel build index.html --out-dir=dist",
+    "start": "vite --open",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -17,22 +20,12 @@
   "devDependencies": {
     "@riotjs/compiler": "^10.0.5",
     "@riotjs/hot-reload": "10.0.1",
-    "@riotjs/parcel-plugin-riot": "6.0.0",
-    "parcel-bundler": "1.12.5"
+    "rollup-plugin-riot": "^10.1.0",
+    "vite": "^8.0.0"
   },
   "dependencies": {
     "@riotjs/observable": "^4.0.4",
     "riot": "^10.0.0",
     "semantic-ui-riot": "2.5.3"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "deasync"
-    ],
-    "peerDependencyRules": {
-      "allowedVersions": {
-        "@riotjs/parcel-plugin-riot>@riotjs/compiler": "10"
-      }
-    }
   }
 }
