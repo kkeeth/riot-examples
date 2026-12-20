@@ -10,8 +10,8 @@ Please refer to the following `npm scripts` to start each applications.
 For example(modal demo)
 
 ```bash
-$ yarn install
-$ yarn modal
+$ pnpm install
+$ pnpm modal
 ```
 
 ```json
