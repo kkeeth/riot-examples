@@ -18,7 +18,7 @@
   </div>
 
   <script>
-    import anime from 'animejs'
+    import { animate, stagger } from 'animejs'
 
     const uid = ((id) => () => id++)(5)
 
@@ -33,10 +33,9 @@
         ]
       },
       onMounted() {
-        anime({
-          targets: 'li',
-          translateX: [200, 0],
-          delay: anime.stagger(100)
+        animate('li', {
+          translateX: { from: 200, to: 0 },
+          delay: stagger(100)
         })
       },
       reload() {
@@ -50,36 +49,33 @@
           id: uid()
         })
         this.update({ items })
-        anime({
-          targets: 'li:last-child',
-          translateX: [200, 0]
+        animate('li:last-child', {
+          translateX: { from: 200, to: 0 }
         })
       },
       remove(e) {
         const { items } = this.state
 
         items.splice(e.target.id, 1)
-        anime({
-          targets: e.target.parentNode,
+        animate(e.target.parentNode, {
           translateX: 200,
-          complete: () => this.update({ items })
+          onComplete: () => this.update({ items })
         })
       },
       expand(e) {
-        anime({
-          targets: e.target.parentNode,
+        animate(e.target.parentNode, {
           scale: 2,
           translateX: 450,
-          complete: (anim) => anim.reset()
+          onComplete: (anim) => anim.reset()
         })
       },
       expandAll() {
-        anime({
-          targets: 'li',
+        animate('li', {
           scale: 2,
           translateX: 450,
-          delay: anime.stagger(100),
-          direction: 'alternate'
+          delay: stagger(100),
+          alternate: true,
+          loop: 1
         })
       }
     }

@@ -8,7 +8,7 @@ export default defineConfig({
     outDir:
       "docs" /** https://vitejs.dev/config/build-options.html#build-outdir */,
     minify:
-      "esbuild" /** https://vitejs.dev/config/build-options.html#build-minify */,
+      "oxc" /** https://vite.dev/config/build-options.html#build-minify */,
     target:
       "esnext" /** https://vitejs.dev/config/build-options.html#build-target */,
   },
