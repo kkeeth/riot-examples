@@ -22,7 +22,7 @@
   "devDependencies": {
     "@riotjs/hot-reload": "^10.0.0",
     "@riotjs/lazy": "^10.0.0",
-    "rollup": "^4.4.1",
+    "rollup": "^5.0.0",
     "rollup-plugin-riot": "^9.0.2",
     "vite": "^8.0.0"
   },
