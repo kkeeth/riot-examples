@@ -2,12 +2,17 @@
 
 ## Usage
 
-First of all, plz execute this commands.
+First of all, create a `.env` file in this directory with your [GIPHY API key](https://developers.giphy.com/).
+
+```
+API_KEY=your_api_key
+```
+
+Then plz execute this commands.
 
 ```cmd
-$ cd ../
-$ yarn install
-$ yarn start
+$ pnpm install
+$ pnpm start
 ```
 
 Perhaps the browser will open automatically and the application should start.

@@ -1,6 +1,4 @@
 import axios from 'axios'
-import dotenv from 'dotenv'
-dotenv.config()
 
 const searchGifs = (query) => {
   // API key
@@ -10,7 +8,7 @@ const searchGifs = (query) => {
   // limit
   const limit = 30
   // API request URL
-  const reqUrl = `${baseUrl}?api_key=${key}&q=${query}&limit=${limit}rating=G`
+  const reqUrl = `${baseUrl}?api_key=${key}&q=${query}&limit=${limit}&rating=G`
   // for debugging or Network error occurred
   // const jsonUrl = "http://localhost:1234/assets/response.json"
 

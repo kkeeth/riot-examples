@@ -6,8 +6,8 @@ First of all, plz execute this commands.
 
 ```cmd
 $ cd ../
-$ yarn install
-$ yarn bheader
+$ pnpm install
+$ pnpm bheader
 ```
 
 Perhaps the browser will open automatically and the application should start.
