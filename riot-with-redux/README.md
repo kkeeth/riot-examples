@@ -5,7 +5,6 @@
 First of all, plz execute this commands.
 
 ```cmd
-$ cd ../
 $ pnpm install
 $ pnpm start
 ```

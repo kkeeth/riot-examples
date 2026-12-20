@@ -14,9 +14,6 @@ importers:
       axios:
         specifier: ^1.0.0
         version: 1.22.0
-      dotenv:
-        specifier: ^18.0.0
-        version: 18.0.10
       riot:
         specifier: ^10.0.0
         version: 10.1.7
@@ -1265,11 +1262,6 @@ packages:
 
   dotenv-expand@5.1.0:
     resolution: {integrity: sha512-YXQl1DSa4/PQyRfgrv6aoNjhasp/p4qs9FjJ4q4cQk+8m4r6k4ZSiEyytKG8f8W9gi8WsQtIObNmKd+tMzNTmA==}
-
-  dotenv@18.0.10:
-    resolution: {integrity: sha512-89FAA1xchzK2mxVWdr5F/0rldwiueXs6zJM86rO66EzekR1iBdiXRthyG+m5GvkJaFH3C2LESzamTkgndmLT2A==}
-    engines: {node: '>=12'}
-    hasBin: true
 
   dotenv@5.0.1:
     resolution: {integrity: sha512-4As8uPrjfwb7VXC+WnLCbXK7y+Ueb2B3zgNCePYfhxS1PYeaO1YTeplffTEcbfLhvFNGLAz90VvJs9yomG7bow==}
@@ -4542,8 +4534,6 @@ snapshots:
       is-obj: 2.0.0
 
   dotenv-expand@5.1.0: {}
-
-  dotenv@18.0.10: {}
 
   dotenv@5.0.1: {}
 
