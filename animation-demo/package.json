@@ -32,5 +32,6 @@
     "animore": "^2.0.3",
     "riot": "^10.0.0",
     "sanitize.css": "^13.0.0"
-  }
+  },
+  "packageManager": "pnpm@10.34.10"
 }

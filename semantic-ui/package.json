@@ -27,5 +27,6 @@
     "@riotjs/observable": "^4.0.4",
     "riot": "^10.0.0",
     "semantic-ui-riot": "2.5.3"
-  }
+  },
+  "packageManager": "pnpm@10.34.10"
 }

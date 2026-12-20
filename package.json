@@ -29,5 +29,6 @@
   "homepage": "https://github.com/kkeeth/riot-examples#readme",
   "devDependencies": {
     "http-server": "14.1.1"
-  }
+  },
+  "packageManager": "pnpm@10.34.10"
 }
