@@ -27,5 +27,5 @@
     "@riotjs/observable": "^4.0.4",
     "riot": "^10.0.0"
   },
-  "packageManager": "pnpm@10.34.10"
+  "packageManager": "pnpm@12.31.0"
 }
