@@ -28,5 +28,5 @@
     "riot": "^10.0.0",
     "semantic-ui-riot": "2.5.3"
   },
-  "packageManager": "pnpm@10.34.10"
+  "packageManager": "pnpm@12.31.0"
 }

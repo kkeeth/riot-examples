@@ -28,5 +28,5 @@
     "axios": "^1.0.0",
     "riot": "^10.0.0"
   },
-  "packageManager": "pnpm@10.34.10"
+  "packageManager": "pnpm@12.31.0"
 }
